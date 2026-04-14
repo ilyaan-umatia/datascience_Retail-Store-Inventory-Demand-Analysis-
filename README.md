@@ -7,7 +7,7 @@ The objective is to support **data-driven inventory planning and store performan
 
 ## 📊 Dashboard
 
-![Retail Store Inventory & Demand Dashboard](dashboard_img.png)
+![Retail Store Inventory & Demand Dashboard](PowerBI/PowerBI%20Dashboard/dashboard_img.png)
 
 ---
 
